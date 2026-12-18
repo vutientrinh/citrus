@@ -17,6 +17,7 @@
 package org.citrusframework.mcp;
 
 import org.citrusframework.CitrusVersion;
+import org.citrusframework.catalog.CitrusCatalog;
 import org.citrusframework.exceptions.CitrusRuntimeException;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
@@ -30,16 +31,16 @@ public class CatalogServiceTest {
 
     @Test
     public void shouldKeepGivenVersion() {
-        Assertions.assertEquals("5.3.0", CatalogService.requireVersion("5.3.0"));
+        Assertions.assertEquals("5.3.0", CitrusCatalog.requireVersion("5.3.0"));
     }
 
     @Test
     public void shouldRejectBlankVersion() {
-        Assertions.assertThrows(CitrusRuntimeException.class, () -> CatalogService.requireVersion(""));
+        Assertions.assertThrows(CitrusRuntimeException.class, () -> CitrusCatalog.requireVersion(""));
     }
 
     @Test
     public void shouldRejectNullVersion() {
-        Assertions.assertThrows(CitrusRuntimeException.class, () -> CatalogService.requireVersion(null));
+        Assertions.assertThrows(CitrusRuntimeException.class, () -> CitrusCatalog.requireVersion(null));
     }
 }

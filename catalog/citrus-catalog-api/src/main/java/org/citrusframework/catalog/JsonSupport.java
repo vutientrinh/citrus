@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.citrusframework.jbang.cli;
+package org.citrusframework.catalog;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import tools.jackson.core.StreamReadFeature;

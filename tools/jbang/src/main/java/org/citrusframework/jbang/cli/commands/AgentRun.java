@@ -50,7 +50,7 @@ import org.citrusframework.api.agent.CitrusAgentSettings;
 import org.citrusframework.common.TestSourceHelper;
 import org.citrusframework.exceptions.CitrusRuntimeException;
 import org.citrusframework.jbang.cli.CitrusJBangMain;
-import org.citrusframework.jbang.cli.JsonSupport;
+import org.citrusframework.catalog.JsonSupport;
 import org.citrusframework.api.main.TestRunConfiguration;
 import org.citrusframework.report.OutputStreamReporter;
 import org.citrusframework.report.TestResults;

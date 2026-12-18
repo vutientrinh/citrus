@@ -30,7 +30,8 @@ import java.util.stream.Stream;
 import org.citrusframework.CitrusVersion;
 import org.citrusframework.exceptions.CitrusRuntimeException;
 import org.citrusframework.jbang.cli.CitrusJBangMain;
-import org.citrusframework.jbang.cli.JsonSupport;
+import org.citrusframework.catalog.ComponentDefinition;
+import org.citrusframework.catalog.JsonSupport;
 import org.citrusframework.spi.Resource;
 import org.citrusframework.util.ClassLoaderHelper;
 import org.citrusframework.util.FileUtils;
@@ -317,11 +318,4 @@ public interface CodeAnalyzer {
                       String[] containers, String[] endpoints, String[] functions, String[] validationMatcher) {
     }
 
-    /**
-     * Citrus component definition provides information about the component.
-     * Components may be one of test actions, containers, endpoints, functions or validation matcher.
-     */
-    record ComponentDefinition(String kind, String version, String name, String group, String module,
-                               String title, String description, JsonNode propertiesSchema) {
-    }
 }

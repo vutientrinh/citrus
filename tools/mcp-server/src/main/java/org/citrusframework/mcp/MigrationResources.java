@@ -22,6 +22,7 @@ import io.quarkiverse.mcp.server.ResourceTemplateArg;
 import io.quarkiverse.mcp.server.TextResourceContents;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
+import org.citrusframework.catalog.JsonSupport;
 
 @ApplicationScoped
 public class MigrationResources {

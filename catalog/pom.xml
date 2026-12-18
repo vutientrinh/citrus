@@ -15,6 +15,7 @@
   <packaging>pom</packaging>
 
   <modules>
+    <module>citrus-catalog-api</module>
     <module>citrus-core</module>
     <module>citrus-endpoint-catalog</module>
     <module>citrus-bom</module>

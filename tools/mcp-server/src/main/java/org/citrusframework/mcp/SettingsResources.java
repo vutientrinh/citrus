@@ -22,6 +22,7 @@ import io.quarkiverse.mcp.server.ResourceTemplateArg;
 import io.quarkiverse.mcp.server.TextResourceContents;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
+import org.citrusframework.catalog.JsonSupport;
 
 /**
  * MCP Resources exposing Citrus system property and environment variable settings.

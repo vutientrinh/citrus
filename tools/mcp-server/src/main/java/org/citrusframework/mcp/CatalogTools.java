@@ -26,6 +26,8 @@ import io.quarkiverse.mcp.server.ToolCallException;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import org.citrusframework.CitrusVersion;
+import org.citrusframework.catalog.ComponentDefinition;
+import org.citrusframework.catalog.JsonSupport;
 import tools.jackson.databind.JsonNode;
 
 /**
@@ -96,7 +98,7 @@ public class CatalogTools {
 
         try {
             catalogService.loadCatalog(version);
-            CatalogService.ComponentDefinition definition = catalogService.getTestActions().get(name);
+            ComponentDefinition definition = catalogService.getTestActions().get(name);
             if (definition == null) {
                 definition = catalogService.getTestContainers().get(name);
             }
@@ -128,7 +130,7 @@ public class CatalogTools {
 
         try {
             catalogService.loadCatalog(version);
-            CatalogService.ComponentDefinition definition = catalogService.getTestActions().get(name);
+            ComponentDefinition definition = catalogService.getTestActions().get(name);
             if (definition == null) {
                 definition = catalogService.getTestContainers().get(name);
             }
@@ -196,7 +198,7 @@ public class CatalogTools {
 
         try {
             catalogService.loadCatalog(version);
-            CatalogService.ComponentDefinition definition = catalogService.getEndpoints().get(name);
+            ComponentDefinition definition = catalogService.getEndpoints().get(name);
 
             if (definition == null && !name.contains("-")) {
                 definition = catalogService.getEndpoints().get(name + "-asynchronous");
@@ -229,7 +231,7 @@ public class CatalogTools {
 
         try {
             catalogService.loadCatalog(version);
-            CatalogService.ComponentDefinition definition = catalogService.getEndpoints().get(name);
+            ComponentDefinition definition = catalogService.getEndpoints().get(name);
 
             if (definition == null && !name.contains("-")) {
                 definition = catalogService.getEndpoints().get(name + "-asynchronous");
@@ -248,7 +250,7 @@ public class CatalogTools {
         }
     }
 
-    private ComponentDetailResult toComponentDetailResult(CatalogService.ComponentDefinition definition) {
+    private ComponentDetailResult toComponentDetailResult(ComponentDefinition definition) {
         List<PropertyInfo> properties = new ArrayList<>();
         if (definition.propertiesSchema() != null) {
             Optional.ofNullable(definition.propertiesSchema().asObject().get("properties"))

@@ -22,7 +22,7 @@ import org.aesh.command.invocation.CommandInvocation;
 import org.aesh.command.option.Argument;
 import org.aesh.command.option.ParentCommand;
 import org.citrusframework.jbang.cli.CitrusJBangMain;
-import org.citrusframework.jbang.cli.JsonSupport;
+import org.citrusframework.catalog.JsonSupport;
 import org.citrusframework.jbang.cli.util.CodeAnalyzer;
 import org.citrusframework.jbang.cli.util.DelegatingCodeAnalyzer;
 import org.citrusframework.message.MessagePayloadUtils;

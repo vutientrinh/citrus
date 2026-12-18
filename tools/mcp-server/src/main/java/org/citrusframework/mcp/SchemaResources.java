@@ -22,6 +22,8 @@ import io.quarkiverse.mcp.server.ResourceTemplateArg;
 import io.quarkiverse.mcp.server.TextResourceContents;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
+import org.citrusframework.catalog.ComponentDefinition;
+import org.citrusframework.catalog.JsonSupport;
 
 /**
  * MCP Resources exposing Citrus schemas for instance the YAML and XML DSL schema and endpoint property schemas.
@@ -95,7 +97,7 @@ public class SchemaResources {
         }
 
         try {
-            CatalogService.ComponentDefinition definition = catalogService.getTestActions().get(name);
+            ComponentDefinition definition = catalogService.getTestActions().get(name);
             if (definition == null) {
                 definition = catalogService.getTestContainers().get(name);
             }
@@ -126,7 +128,7 @@ public class SchemaResources {
         }
 
         try {
-            CatalogService.ComponentDefinition definition = catalogService.getEndpoints().get(name);
+            ComponentDefinition definition = catalogService.getEndpoints().get(name);
             if (definition == null) {
                 return error(uri, "Test endpoint not found:" + name);
             }

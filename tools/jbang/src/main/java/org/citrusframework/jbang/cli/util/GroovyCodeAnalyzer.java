@@ -24,6 +24,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
+import org.citrusframework.catalog.ComponentDefinition;
 import org.citrusframework.util.StringUtils;
 
 public class GroovyCodeAnalyzer implements CodeAnalyzer {
